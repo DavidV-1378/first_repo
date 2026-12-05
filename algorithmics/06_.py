@@ -54,6 +54,7 @@ treshold = 8.0
 def sustained_alert_start(values: list[float], size: int, treshold: float) -> list[int]:
     if size <= 0 or size > len(values):
         raise ValueError("Invalid window size")
+    right = 0
     count = 0
     starts = []
     for index in range(size):

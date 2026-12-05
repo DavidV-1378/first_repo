@@ -63,7 +63,7 @@ def first_complete_block(labels: list[str], required: set[str], size: int) -> in
 
     count_covered = 0 
 
-    for indexes in range(size):
+    for indexes in range(size): 
         label = labels[indexes]
         if label in counts:
             if counts[label] == 0:
