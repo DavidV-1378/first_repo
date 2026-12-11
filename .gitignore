@@ -5,3 +5,12 @@ __pycache__/
 *.iml
 lessons/*
 lessons
+
+*.exe
+*.ilk
+*.obj
+*.pdb
+cpp/**/*.exe
+cpp/**/*.ilk
+cpp/**/*.obj
+cpp/**/*.pdb
