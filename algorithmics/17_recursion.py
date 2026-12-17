@@ -107,19 +107,36 @@ print(sum_digits(5283))"""
 
 # Count of digits of a number.
 
-def digits(n: int):
+"""def digits(n: int):
     if n < 10:
         return 1
     return digits(n // 10) + 1
 
 
-print(digits(5283))
+print(digits(5283))"""
 
-TODO: 
+#TO-DO:
     # 1) Print the digits of a number in original order. 
     # 2) Sum the elements in a list.
     # 3) Find the max element of a list.
     # 4) Find the greatest common devisor with Euclid.
+
+# 1)
+"""def digits_in_order(n: int):
+    if n == 0:
+        return 
+    digits_in_order(n // 10)
+    n = n % 10
+    print(n)
+
+digits_in_order(5283)"""
+
+# 2) 
+def sum_list(values: list):
+    if len(values) == 0:
+        return 0
+    return sum_list(values[1:])
+    
 
 
 
